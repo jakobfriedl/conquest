@@ -64,7 +64,7 @@ proc serializeConfiguration(cq: Conquest, agentBuildInformation: AgentBuildInfor
 
     let (encData, mac) = encrypt(aesKey, nonce, data)
 
-    # Add plaintext encryption material in front of the 
+    # Add plaintext encryption material in front of the encrypted configuration
     packer.addData(aesKey)
     packer.addData(nonce)
     packer.addData(mac)
