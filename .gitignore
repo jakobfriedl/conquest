@@ -7,10 +7,7 @@
 bin/*
 !bin/.gitkeep
 *.exe
-
-# Allow loader .o and .spec files (globally ignored otherwise)
-!/data/tools/tcg/**/*.o
-!/data/tools/tcg/**/*.spec
+*.o
 
 # Ignore custom loaders except the default simple_rdll
 /data/tools/tcg/loaders/*
